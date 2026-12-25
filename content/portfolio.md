@@ -20,7 +20,7 @@
 
 | Compétence (réf. + intitulé) | La preuve (quoi, quand, sous quelle forme) | Ce que j'ai décidé (un choix, et pourquoi) | Écrit, audio, images, etc. (où la retrouver, ou perdue) | 
 |---|---|---|---|
-| Traitement de données spatiales | Préparation des couches sous QGIS pour le projet loup et élevage dans le canton de Vaud (MNT, pente, forêts, routes, bâtiments, projection EPSG:2056), nov.-déc. 2026, GeoPackage | J'ai choisi une grille de 5 km, parce que les points GBIF sont généralisés à cette échelle | GeoPackage du projet, dossier du projet (OneDrive) |
+| Traitement de données spatiales | Préparation des couches sous QGIS pour le projet loup et élevage dans le canton de Vaud (MNT, rasters de pente et de rugosité, forêts, routes, bâtiments, projection EPSG:2056), nov.-déc. 2026, GeoPackage | J'ai choisi une grille de 5 km, parce que les points GBIF sont généralisés à cette échelle | GeoPackage du projet, dossier geoinfo2_projet_justincherix sur mon ordinateur |
 | Formulation d'une problématique | Question de recherche, zone d'étude et hypothèses, étape I du projet, oct.-nov. 2026, quiz Moodle et schéma des géotraitements en PDF | J'ai limité l'étude au canton de Vaud et retenu une régression logistique présence/absence | Moodle (réponses de l'étape I), schéma PDF [où tu l'as enregistré] |
 | Analyse de données quantitatives | [Exercice ou examen de méthodes quantitatives 1, 2 ou 3 : quoi, quand, forme] | [Un choix de méthode que tu as fait, et pourquoi] | [Où tu peux rouvrir le document] |
 | [Compétence hors cursus] | [Quoi, quand, sous quelle forme] | [Ce que tu as décidé, et pourquoi] | [Où le retrouver, ou « perdue »] |
