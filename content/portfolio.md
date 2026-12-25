@@ -2,32 +2,28 @@
 
 **Orientation :** Géosciences - Géographie
 
-[Lien de l'arbre des connaissances](https://gse-sondage.unil.ch/quiz-rentree-fgse/arbre/) *(filtre sur ton orientation)*
-
 ---
 
 ## 1. Cinq compétences que je reconnais avoir travaillées
 
-*Celles que tu reconnais, pas celles que tu devrais avoir. La référence suffit, par ex. TELEDE-3, avec trois mots d'intitulé.*
 
-1. 
-2. 
-3. 
-4. 
-5. 
+1. **Traitement de données spatiales** : préparation des couches sous QGIS
+2. **Recherche de sources de données** : choix et documentation de sources ouvertes 
+3. **Formulation d'une problématique** : question de recherche, zone d'étude et hypothèses
+4. **Récolte de données qualitatives** : entretiens, observations de terrain et prise de note puis organisation des informations recueillies pour répondre à une problématique
+5. **Analyse de données quantitatives** : calcul et interprétation de statistique descriptive, et utilisation de ces mesures pour décrire et comparer des jeux de données
 
 ---
 
 ## 2. Trois de ces cinq, avec leur preuve
 
-*Une ligne par preuve. La dernière colonne est la plus importante : peux-tu rouvrir cette preuve en deux minutes ?*
 
 | Compétence (réf. + intitulé) | La preuve (quoi, quand, sous quelle forme) | Ce que j'ai décidé (un choix, et pourquoi) | Écrit, audio, images, etc. (où la retrouver, ou perdue) | 
 |---|---|---|---|
-| Compétence 1 |  |  |  |
-| Compétence 2  |  |  |  |
-|  Compétence 3 |  |  |  |
-|  Compétence 4 (hors cursus) |  |  |  |
+| Traitement de données spatiales | Préparation des couches sous QGIS pour le projet loup et élevage dans le canton de Vaud (MNT, pente, forêts, routes, bâtiments, projection EPSG:2056), nov.-déc. 2026, GeoPackage | J'ai choisi une grille de 5 km, parce que les points GBIF sont généralisés à cette échelle | GeoPackage du projet, dossier du projet (OneDrive) |
+| Formulation d'une problématique | Question de recherche, zone d'étude et hypothèses, étape I du projet, oct.-nov. 2026, quiz Moodle et schéma des géotraitements en PDF | J'ai limité l'étude au canton de Vaud et retenu une régression logistique présence/absence | Moodle (réponses de l'étape I), schéma PDF [où tu l'as enregistré] |
+| Analyse de données quantitatives | [Exercice ou examen de méthodes quantitatives 1, 2 ou 3 : quoi, quand, forme] | [Un choix de méthode que tu as fait, et pourquoi] | [Où tu peux rouvrir le document] |
+| [Compétence hors cursus] | [Quoi, quand, sous quelle forme] | [Ce que tu as décidé, et pourquoi] | [Où le retrouver, ou « perdue »] |
 ---
 
 *Arbre des connaissances, état au 21 octobre 2026 · [gse-sondage.unil.ch/quiz-rentree-fgse/arbre/](https://gse-sondage.unil.ch/quiz-rentree-fgse/arbre/)*
